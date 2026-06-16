@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Managerial Economics Reviewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="rev-wrap">
+    <header class="page-header">
+      <div class="page-header-copy">
+        <h1>Managerial Economics Reviewer</h1>
+        <p>Organized notes with examples, computations, and interactive navigation.</p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle dark mode">Dark mode</button>
+    </header>
+
+    <nav class="nav" aria-label="Reviewer sections">
+      <button class="nav-btn active" data-target="intro">Intro to Econ</button>
+      <button class="nav-btn" data-target="goals">Goals of the Firm</button>
+      <button class="nav-btn" data-target="profit">Profit Types</button>
+      <button class="nav-btn" data-target="opp">Opportunity Cost</button>
+      <button class="nav-btn" data-target="porter">Porter's 5 Forces</button>
+      <button class="nav-btn" data-target="supply">Supply</button>
+      <button class="nav-btn" data-target="rivalry">Market Rivalry</button>
+      <button class="nav-btn" data-target="marginal">Marginal Analysis</button>
+    </nav>
+
+    <main>
+      <section id="intro" class="section visible" tabindex="0">
+        <div class="section-header-wrapper">
+          <p class="section-header">Introduction to Economics & Managerial Economics</p>
+        </div>
+        <article class="card">
+          <span class="tag tag-blue">What is Economics?</span>
+          <p class="card-body">Economics is the social science that studies the choices individuals, businesses, and governments make when they cope with <strong>scarcity</strong> — the condition where wants exceed available resources. It is divided into:</p>
+          <div class="compare-grid" style="margin-top:.85rem">
+            <div class="compare-card">
+              <h4>Microeconomics</h4>
+              <ul><li>Studies individual choices</li><li>Behavior of households & firms</li><li>How choices interact in markets</li></ul>
+            </div>
+            <div class="compare-card">
+              <h4>Macroeconomics</h4>
+              <ul><li>Aggregate economy-wide effects</li><li>National & global economy</li><li>Government policies</li></ul>
+            </div>
+          </div>
+          <div class="example-box"><strong>Example:</strong> Microeconomics asks "Why did the price of rice increase this month?" Macroeconomics asks "Why is the Philippines' inflation rate rising?"</div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-green">What is Managerial Economics?</span>
+          <p class="card-body">Managerial economics applies economic theories and principles of microeconomics and macroeconomics to solve <strong>business problems</strong> and aid managerial decision-making. Its goal is to achieve efficiency in costing and production to maximize profit.</p>
+          <div class="example-box"><strong>Example:</strong> A manager uses managerial economics to decide: "Should we produce 500 or 1,000 units this month?" by comparing costs and expected revenue.</div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-amber">6 Core Ideas — Economic Way of Thinking</span>
+          <div style="margin-top:.5rem">
+            <div class="step"><div class="step-num">1</div><div class="step-text"><strong>A choice is a tradeoff</strong> — getting more of one thing means giving up something else.</div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-text"><strong>Rational choices</strong> — people compare benefits and costs before deciding.</div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-text"><strong>Benefit</strong> — the gain or pleasure you get from something.</div></div>
+            <div class="step"><div class="step-num">4</div><div class="step-text"><strong>Cost</strong> — what you must give up to get something.</div></div>
+            <div class="step"><div class="step-num">5</div><div class="step-text"><strong>Choices are made at the margin</strong> — most decisions are "how much more?" not "all or nothing?"</div></div>
+            <div class="step"><div class="step-num">6</div><div class="step-text"><strong>Choices respond to incentives</strong> — people do more of what benefits them and less of what costs them.</div></div>
+          </div>
+          <div class="example-box"><strong>Example:</strong> You decide to study one more hour. You compare: benefit = better exam score; cost = missing your favorite show. If the grade improvement is worth it → study!</div>
+        </article>
+      </section>
+
+      <section id="goals" class="section" tabindex="0">
+        <p class="section-header">Goals of the Firm</p>
+        <article class="card">
+          <span class="tag tag-blue">3 Main Goals</span>
+          <div style="margin-top:.75rem">
+            <div class="force-item blue"><div class="force-name">1. Earn and Maximize Profit</div><div class="force-desc">The primary goal — ensure total revenue exceeds total cost consistently.</div></div>
+            <div class="force-item teal"><div class="force-name">2. Increase its Own Value as an Economic Activity</div><div class="force-desc">Grow the firm's worth over time through expansion, efficiency, and market share.</div></div>
+            <div class="force-item purple"><div class="force-name">3. Improve the Quality of Life in the Community</div><div class="force-desc">Contribute to society through jobs, products, services, and responsible business practices.</div></div>
+          </div>
+          <div class="example-box"><strong>Example:</strong> Jollibee's goals are: (1) earn profit by selling food, (2) expand its brand value globally, and (3) serve Filipino communities through local hiring and affordable food.</div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-green">5 Principles of Effective Management</span>
+          <div style="margin-top:.5rem">
+            <div class="key-point">Identify goals and constraints</div>
+            <div class="key-point">Recognize the nature and importance of profits</div>
+            <div class="key-point">Understand incentives</div>
+            <div class="key-point">Understand markets</div>
+            <div class="key-point">Recognize the time value of money</div>
+          </div>
+        </article>
+      </section>
+
+      <section id="profit" class="section" tabindex="0">
+        <p class="section-header">Types of Profit</p>
+
+        <article class="card">
+          <span class="tag tag-blue">What is Profit?</span>
+          <p class="card-body">Profit occurs when total revenue is <strong>greater than total cost</strong>. It is the prime motivator in a capitalist system.</p>
+          <div class="formula">Profit = Total Revenue − Total Cost &nbsp;&nbsp;(Income − Expenses)</div>
+          <div class="example-box"><strong>Example:</strong> You sell 100 cups of lemonade at ₱20 each. Revenue = ₱2,000. Your ingredients + labor cost ₱1,200. Profit = ₱2,000 − ₱1,200 = <strong>₱800</strong>.</div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-green">Accounting Profit vs. Economic Profit</span>
+          <div class="compare-grid">
+            <div class="compare-card">
+              <h4 style="color:#1D9E75">Accounting Profit</h4>
+              <ul>
+                <li>Based on GAAP</li>
+                <li>Total Revenue − Explicit costs only</li>
+                <li>Shown on financial statements</li>
+                <li>Short-term/project-level view</li>
+                <li>Reported to managers by accounting dept</li>
+              </ul>
+            </div>
+            <div class="compare-card">
+              <h4 style="color:#378ADD">Economic Profit</h4>
+              <ul>
+                <li>Based on economic principles</li>
+                <li>Revenue − Explicit AND implicit costs</li>
+                <li>Used for market entry/exit decisions</li>
+                <li>Macro/whole-project timeline view</li>
+                <li>Usually lower than accounting profit</li>
+              </ul>
+            </div>
+          </div>
+          <div class="example-box" style="margin-top:.85rem">
+            <strong>Example:</strong><br />
+            You run a sari-sari store. You earn ₱50,000/month in sales.<br />
+            — Cost of goods + utilities = ₱30,000 (explicit costs)<br />
+            — <strong>Accounting Profit = ₱50,000 − ₱30,000 = ₱20,000</strong><br /><br />
+            But you gave up a ₱15,000/month office job to run this store (implicit/opportunity cost).<br />
+            — <strong>Economic Profit = ₱50,000 − ₱30,000 − ₱15,000 = ₱5,000</strong><br /><br />
+            The economic profit is much lower because it includes what you gave up!
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-amber">Explicit vs. Implicit Costs</span>
+          <div class="compare-grid">
+            <div class="compare-card">
+              <h4>Explicit Costs</h4>
+              <ul><li>Direct, out-of-pocket payments</li><li>Wages, rent, raw materials, utilities</li><li>Easy to measure and record</li></ul>
+            </div>
+            <div class="compare-card">
+              <h4>Implicit Costs</h4>
+              <ul><li>Opportunity costs of owned resources</li><li>Forgone salary, forgone rent income</li><li>Hard to measure — often overlooked</li></ul>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="opp" class="section" tabindex="0">
+        <p class="section-header">Opportunity Cost</p>
+        <article class="card">
+          <span class="tag tag-blue">Definition</span>
+          <p class="card-body">Opportunity cost is the <strong>value of the best alternative you give up</strong> when you make a choice. It is the implicit cost of choosing one option over another.</p>
+          <div class="example-box">
+            <strong>Example 1 — Studying this textbook:</strong><br />
+            Explicit cost: ₱500 for the book. Implicit (opportunity) cost: the time you could have spent watching Netflix, sleeping, or studying another subject.
+            <br /><br />
+            <strong>Example 2 — Career choice:</strong><br />
+            You choose to become a nurse (earning ₱25,000/month) instead of a teacher (earning ₱22,000/month). Opportunity cost = ₱22,000 (what you gave up). But if you chose teaching over nursing, your opportunity cost = ₱25,000.
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag tag-green">3 Key Points</span>
+          <div style="margin-top:.5rem">
+            <div class="key-point"><strong>Whenever a choice is made, something is given up</strong> — there's no free lunch.</div>
+            <div class="key-point"><strong>Opportunity cost = the value of the best alternative</strong> foregone, not just any alternative.</div>
+            <div class="key-point"><strong>Choices involve trading off</strong> the expected value of one opportunity against the next best option.</div>
+          </div>
+          <div class="example-box">
+            <strong>Example — Investing ₱100,000:</strong><br />
+            Option A: Put in a bank at 3% interest → ₱3,000/year<br />
+            Option B: Start a business → expected ₱15,000/year<br />
+            If you choose Business (B), your opportunity cost is ₱3,000 (what you gave up from Option A).<br />
+            If you choose Bank (A), your opportunity cost is ₱15,000 (the business income you gave up).
+          </div>
+        </article>
+      </section>
+
+      <section id="porter" class="section" tabindex="0">
+        <p class="section-header">Michael Porter's Five Forces Framework</p>
+        <article class="card">
+          <span class="tag tag-blue">Overview</span>
+          <p class="card-body">Created by Michael Porter of Harvard Business School (1979). This framework analyzes the <strong>competitive environment</strong> of an industry to assess its attractiveness and likely profitability. Five forces can erode or boost your profitability.</p>
+        </article>
+
+        <article class="card">
+          <div class="force-item blue">
+            <div class="force-name">1. Barriers to Entry (Threat of New Entrants)</div>
+            <div class="force-desc">How easy is it for new competitors to enter your market? High barriers = safer position.</div>
+            <div class="pill-row"><span class="pill">Entry Cost</span><span class="pill">Economies of Scale</span><span class="pill">Sunk Cost</span><span class="pill">Reputation</span><span class="pill">Government Restraints</span></div>
+            <div class="example-box" style="margin-top:.6rem"><strong>Example:</strong> It's very hard to start a new airline — you need billions for aircraft, licenses, airport slots. High barrier → existing airlines are safer from new competition.</div>
+          </div>
+          <div class="force-item teal" style="margin-top:.6rem">
+            <div class="force-name">2. Power of Input Suppliers</div>
+            <div class="force-desc">How much power do your suppliers have to raise prices or reduce quality?</div>
+            <div class="pill-row"><span class="pill">Supplier Concentration</span><span class="pill">Switching Costs</span><span class="pill">Alternative Inputs</span></div>
+            <div class="example-box" style="margin-top:.6rem"><strong>Example:</strong> A bakery that buys from only one flour supplier is vulnerable. If that supplier raises prices, the bakery's costs go up. Having multiple flour suppliers = lower supplier power.</div>
+          </div>
+          <div class="force-item amber" style="margin-top:.6rem">
+            <div class="force-name">3. Power of Buyers</div>
+            <div class="force-desc">How much can your buyers pressure you to lower prices or increase quality?</div>
+            <div class="pill-row"><span class="pill">Buyer Concentration</span><span class="pill">Switching Cost</span><span class="pill">Substitute Products</span></div>
+            <div class="example-box" style="margin-top:.6rem"><strong>Example:</strong> SM Supermarket buys from hundreds of small food suppliers. SM has high buyer power — it can demand lower prices because suppliers fear losing the contract.</div>
+          </div>
+          <div class="force-item coral" style="margin-top:.6rem">
+            <div class="force-name">4. Competitive Rivalry</div>
+            <div class="force-desc">How many competitors do you have, and how intense is the competition?</div>
+            <div class="pill-row"><span class="pill">Number of Rivals</span><span class="pill">Price Competition</span><span class="pill">Differentiation</span><span class="pill">Switching Cost</span></div>
+            <div class="example-box" style="margin-top:.6rem"><strong>Example:</strong> Jollibee vs. McDonald's vs. KFC vs. Burger King — intense rivalry! Each must compete on price, quality, promos, and service. Low rivalry example: PLDT vs Globe — only two major telcos, less extreme competition.</div>
+          </div>
+          <div class="force-item purple" style="margin-top:.6rem">
+            <div class="force-name">5. Threat of Substitution</div>
+            <div class="force-desc">How likely are customers to find a completely different way to meet the same need?</div>
+            <div class="pill-row"><span class="pill">Substitute Products</span><span class="pill">Complementary Products</span><span class="pill">Network Effects</span></div>
+            <div class="example-box" style="margin-top:.6rem"><strong>Example:</strong> Taxi companies face threat from substitutes — Grab, e-bikes, or even walking. If the substitute is cheaper and easier, customers switch, reducing your profit.</div>
+          </div>
+        </article>
+      </section>
+
+      <section id="supply" class="section" tabindex="0">
+        <p class="section-header">Law of Supply & Its Determinants</p>
+        <article class="card">
+          <span class="tag tag-blue">Law of Supply</span>
+          <p class="card-body">All other things being equal, <strong>quantity supplied is directly related to price</strong>. When price rises, quantity supplied increases; when price falls, quantity supplied decreases.</p>
+          <div class="formula">Price ↑ → Quantity Supplied ↑ &nbsp;|&nbsp; Price ↓ → Quantity Supplied ↓</div>
+          <div class="example-box"><strong>Example:</strong> When the price of mangoes rises from ₱60 to ₱100/kg, farmers are motivated to plant and harvest more mangoes because they earn more profit per kilo.</div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-green">Supply vs. Quantity Supplied</span>
+          <div class="compare-grid">
+            <div class="compare-card">
+              <h4>Supply</h4>
+              <ul><li>The entire schedule of quantities at all possible prices</li><li>A shift in the supply curve (left or right)</li><li>Caused by non-price factors</li></ul>
+            </div>
+            <div class="compare-card">
+              <h4>Quantity Supplied</h4>
+              <ul><li>A specific amount at a specific price</li><li>A movement along the supply curve</li><li>Caused by price changes only</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-amber">6 Determinants of Supply (Supply Shifters)</span>
+          <div style="margin-top:.75rem">
+            <div class="rivalry-type">
+              <div class="rivalry-title">1. Technology</div>
+              <div class="rivalry-body">Better technology → more output from same input → supply increases (shifts right).<br /><strong>Example:</strong> A rice mill that upgrades to a modern machine can process 3× more rice per hour → more supply at every price.</div>
+            </div>
+            <div class="rivalry-type">
+              <div class="rivalry-title">2. Input Prices</div>
+              <div class="rivalry-body">If costs to produce rise → supply decreases (shifts left); if input costs fall → supply increases.<br /><strong>Example:</strong> When fuel prices rise, trucking companies reduce deliveries because transport costs eat into profits.</div>
+            </div>
+            <div class="rivalry-type">
+              <div class="rivalry-title">3. Number of Firms</div>
+              <div class="rivalry-body">More firms in the industry → more total supply (shifts right).<br /><strong>Example:</strong> If 10 new coffee shops open in a town, the total supply of coffee in that town increases.</div>
+            </div>
+            <div class="rivalry-type">
+              <div class="rivalry-title">4. Substitutes in Production</div>
+              <div class="rivalry-body">If a firm can easily switch to producing a more profitable product, supply of the original product decreases.<br /><strong>Example:</strong> A factory that makes trucks converts some lines to cars when car prices rise → truck supply decreases (shifts left).</div>
+            </div>
+            <div class="rivalry-type">
+              <div class="rivalry-title">5. Government Policies (Taxes & Regulations)</div>
+              <div class="rivalry-body">Higher taxes → higher production cost → supply decreases. Subsidies → supply increases.<br /><strong>Example:</strong> A new excise tax on cigarettes raises production cost → tobacco companies supply fewer cigarettes.</div>
+            </div>
+            <div class="rivalry-type">
+              <div class="rivalry-title">6. Producer Expectations</div>
+              <div class="rivalry-body">If producers expect prices to rise in the future, they may withhold current supply to sell later at a higher price.<br /><strong>Example:</strong> Rice traders who expect a typhoon (and thus price hike) may store rice now and sell it later → current supply decreases.</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="rivalry" class="section" tabindex="0">
+        <p class="section-header">Understanding the Market & Market Rivalry</p>
+        <article class="card">
+          <span class="tag tag-blue">The 3 Sources of Market Rivalry</span>
+          <p class="card-body">The final outcome of any market depends on the bargaining power of buyers vs. sellers. There are three forms of rivalry:</p>
+          <div style="margin-top:.85rem">
+            <div class="rivalry-type">
+              <div class="rivalry-title" style="color:#378ADD">1. Consumer–Producer Rivalry</div>
+              <div class="rivalry-body">Consumers try to negotiate the <em>lowest</em> price; producers try to negotiate the <em>highest</em> price. They have competing interests over the final price of a good.</div>
+              <div class="example-box" style="margin-top:.5rem"><strong>Example:</strong> A buyer at a palengke (wet market) tries to haggle the price of fish down from ₱250 to ₱200/kg. The fish vendor resists and pushes for ₱230. The final price depends on who has more leverage.</div>
+            </div>
+            <div class="rivalry-type" style="margin-top:.6rem">
+              <div class="rivalry-title" style="color:#1D9E75">2. Consumer–Consumer Rivalry</div>
+              <div class="rivalry-body">When goods are scarce, consumers compete with each other for the right to buy. This reduces consumers' bargaining power and can drive prices up.</div>
+              <div class="example-box" style="margin-top:.5rem"><strong>Example:</strong> During the pandemic, when hand sanitizers became scarce, consumers competed to buy limited stock — some bidding higher prices online. Scarcity drove up prices because buyers were competing against each other.</div>
+            </div>
+            <div class="rivalry-type" style="margin-top:.6rem">
+              <div class="rivalry-title" style="color:#BA7517">3. Producer–Producer Rivalry</div>
+              <div class="rivalry-body">When multiple sellers offer the same product, producers compete with each other for the right to serve available customers. This disciplines sellers and benefits buyers.</div>
+              <div class="example-box" style="margin-top:.5rem"><strong>Example:</strong> Three water refilling stations in the same neighborhood all lower their prices to ₱25/gallon to attract customers from competitors. Customers benefit from this rivalry between producers.</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="marginal" class="section" tabindex="0">
+        <p class="section-header">Marginal Analysis</p>
+        <article class="card">
+          <span class="tag tag-blue">What is Marginal Analysis?</span>
+          <p class="card-body">Marginal analysis compares the <strong>additional benefit</strong> of one more unit of an action against its <strong>additional cost</strong>. It helps managers find the optimal level of output, labor, or any decision variable.</p>
+          <div class="compare-grid">
+            <div class="compare-card">
+              <h4>Marginal Benefit (MB)</h4>
+              <ul><li>Additional benefit from one more unit</li><li>Example: improvement in grade from 1 more hour of studying</li></ul>
+            </div>
+            <div class="compare-card">
+              <h4>Marginal Cost (MC)</h4>
+              <ul><li>Additional cost from one more unit</li><li>Example: time and fatigue from 1 more hour of studying</li></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-green">The Marginal Principle (Decision Rule)</span>
+          <div class="formula">Continue if MB > MC &nbsp;|&nbsp; Stop when MB = MC &nbsp;|&nbsp; Marginal Net Benefit = MB − MC = 0</div>
+          <div class="example-box"><strong>Studying example:</strong> You're studying for an exam. Each extra hour improves your score (MB) but also costs you sleep and energy (MC). You should keep studying as long as the grade improvement is worth the sacrifice. Stop when the extra hour adds as much cost as benefit.</div>
+        </article>
+
+        <article class="card">
+          <span class="tag tag-amber">Worked Computation</span>
+          <p class="card-body" style="margin-bottom:.75rem">This table shows how to find the profit-maximizing level of a control variable (e.g., number of workers, machines, or units produced):</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Control Variable (Q)</th>
+                  <th>Total Benefit B(Q)</th>
+                  <th>Total Cost C(Q)</th>
+                  <th>Net Benefit B−C</th>
+                  <th>Marginal Benefit MB</th>
+                  <th>Marginal Cost MC</th>
+                  <th>Marginal Net Benefit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>0</td><td>0</td><td>0</td><td>0</td><td>—</td><td>—</td><td>—</td></tr>
+                <tr><td>1</td><td>90</td><td>10</td><td>80</td><td>90</td><td>10</td><td>80</td></tr>
+                <tr><td>2</td><td>170</td><td>30</td><td>140</td><td>80</td><td>20</td><td>60</td></tr>
+                <tr><td>3</td><td>240</td><td>60</td><td>180</td><td>70</td><td>30</td><td>40</td></tr>
+                <tr><td>4</td><td>300</td><td>100</td><td>200</td><td>60</td><td>40</td><td>20</td></tr>
+                <tr class="highlight"><td>5 ★</td><td>350</td><td>150</td><td>200</td><td>50</td><td>50</td><td>0</td></tr>
+                <tr class="neg"><td>6</td><td>390</td><td>210</td><td>180</td><td>40</td><td>60</td><td>−20</td></tr>
+                <tr class="neg"><td>7</td><td>420</td><td>280</td><td>140</td><td>30</td><td>70</td><td>−40</td></tr>
+                <tr class="neg"><td>8</td><td>440</td><td>360</td><td>80</td><td>20</td><td>80</td><td>−60</td></tr>
+                <tr class="neg"><td>9</td><td>450</td><td>450</td><td>0</td><td>10</td><td>90</td><td>−80</td></tr>
+                <tr class="neg"><td>10</td><td>450</td><td>550</td><td>−100</td><td>0</td><td>100</td><td>−100</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="compute-note">
+            <strong>How to read this table:</strong><br /><br />
+            <strong>MB (Marginal Benefit)</strong> = change in Total Benefit from one unit to the next.<br />
+            → From Q=1 to Q=2: MB = 170 − 90 = <strong>80</strong><br />
+            → From Q=4 to Q=5: MB = 350 − 300 = <strong>50</strong><br /><br />
+            <strong>MC (Marginal Cost)</strong> = change in Total Cost from one unit to the next.<br />
+            → From Q=1 to Q=2: MC = 30 − 10 = <strong>20</strong><br />
+            → From Q=4 to Q=5: MC = 150 − 100 = <strong>50</strong><br /><br />
+            <strong>Marginal Net Benefit</strong> = MB − MC<br />
+            → At Q=5: 50 − 50 = <strong>0</strong> ← This is the optimal point!<br /><br />
+            <strong>Net Benefit</strong> = Total Benefit − Total Cost (your profit at each level)<br />
+            → At Q=5: 350 − 150 = <strong>200 ← Maximum profit!</strong><br /><br />
+            <strong>Why stop at Q=5?</strong> At Q=6, Net Benefit drops from 200 to 180. Adding a 6th unit costs ₱60 more but only adds ₱40 in benefit — you lose ₱20. This is the Law of Diminishing Marginal Returns in action.
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
